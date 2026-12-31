@@ -1,0 +1,8 @@
+# SPDX-FileCopyrightText: 2026 Trần Kính Hoàng <https://github.com/hoaug-tran>
+# SPDX-License-Identifier: Apache-2.0
+
+/target
+/dist
+/re
+*.log
+__pycache__/

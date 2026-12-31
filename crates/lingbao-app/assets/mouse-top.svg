@@ -1,0 +1,16 @@
+<!-- SPDX-FileCopyrightText: 2026 Trần Kính Hoàng <https://github.com/hoaug-tran>
+     SPDX-License-Identifier: Apache-2.0 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="1280" viewBox="-160 -10 320 640">
+<defs><linearGradient id="recess"><stop offset="0" stop-opacity=".5"/><stop offset=".07" stop-opacity=".26"/><stop offset=".2" stop-opacity=".06"/><stop offset=".5" stop-opacity="0"/><stop offset=".8" stop-opacity=".06"/><stop offset=".93" stop-opacity=".26"/><stop offset="1" stop-opacity=".5"/></linearGradient><linearGradient id="well" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#040405"/><stop offset=".22" stop-color="#040405" stop-opacity=".9"/><stop offset=".36" stop-color="#040405" stop-opacity="0"/><stop offset=".64" stop-color="#040405" stop-opacity="0"/><stop offset=".78" stop-color="#040405" stop-opacity=".9"/><stop offset="1" stop-color="#040405"/></linearGradient><linearGradient id="hollow" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".34"/><stop offset=".45" stop-color="#000" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity=".04"/></linearGradient></defs>
+<path d="M-160-10H160V530H-160Z" fill="@shell"/>
+<path d="M-18.500-10H18.500V60H-18.500Z" fill="url(#recess)"/>
+<path d="M-18.500 60H18.500V131Q18.500 138 11 138H-11Q-18.500 138-18.500 131Z" fill="#17181a"/>
+<path d="M-15 60H-11.500V138H-15ZM11.500 60H15V138H11.500Z" fill="@rim"/>
+<path d="M-11.4 63H11.4M-11.4 66H11.4M-11.4 69H11.4M-11.4 72H11.4M-11.4 75H11.4M-11.4 78H11.4M-11.4 81H11.4M-11.4 84H11.4M-11.4 87H11.4M-11.4 90H11.4M-11.4 93H11.4M-11.4 96H11.4M-11.4 99H11.4M-11.4 102H11.4M-11.4 105H11.4M-11.4 108H11.4M-11.4 111H11.4M-11.4 114H11.4M-11.4 117H11.4M-11.4 120H11.4M-11.4 123H11.4M-11.4 126H11.4M-11.4 129H11.4M-11.4 132H11.4M-11.4 135H11.4" stroke="#050506" stroke-width="1.300"/>
+<path d="M-18.500 61H18.500V138H-18.500Z" fill="url(#well)"/>
+<path d="M-160 500H-140V530H-160Z" fill="@gap"/><path d="M140 500H160V530H140Z" fill="#141517"/>
+<path d="M-160 530H160V630H-160Z" fill="@shell"/>
+<path d="M-25 601V588Q-25 581-18 581H18Q25 581 25 588V601Z" fill="url(#hollow)"/>
+<path d="M-31 620V598H-26V601H26V598H31V620Z" fill="#0b0c0d"/>
+<rect x="-18" y="594.5" width="36" height="13" rx="6.500" fill="#030304" stroke="#9a9ea3" stroke-width="1.300"/><path d="M-11 601H11" stroke="#2b2e32" stroke-width="3" stroke-linecap="round"/>
+</svg>

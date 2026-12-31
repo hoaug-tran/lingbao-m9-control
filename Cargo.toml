@@ -1,0 +1,33 @@
+# SPDX-FileCopyrightText: 2026 Trần Kính Hoàng <https://github.com/hoaug-tran>
+# SPDX-License-Identifier: Apache-2.0
+
+[workspace]
+members = ["crates/lingbao-*"]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+authors = ["Trần Kính Hoàng"]
+license = "Apache-2.0"
+repository = "https://github.com/hoaug-tran/lingbao-m9-control"
+publish = false
+
+[workspace.dependencies]
+lingbao-core = { path = "crates/lingbao-core" }
+lingbao-device = { path = "crates/lingbao-device" }
+lingbao-i18n = { path = "crates/lingbao-i18n" }
+lingbao-protocol = { path = "crates/lingbao-protocol" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+windows-sys = "0.61"
+
+[profile.dev]
+debug = 0
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true

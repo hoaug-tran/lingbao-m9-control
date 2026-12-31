@@ -1,0 +1,32 @@
+// SPDX-FileCopyrightText: 2026 Trần Kính Hoàng <https://github.com/hoaug-tran>
+// SPDX-License-Identifier: Apache-2.0
+
+#pragma code_page(65001)
+
+1 ICON "assets/app.ico"
+
+1 VERSIONINFO
+FILEVERSION VERSION_NUMBERS
+PRODUCTVERSION VERSION_NUMBERS
+FILEOS 0x40004L
+FILETYPE 0x1L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", L"Tr\x1EA7n K\x00EDnh Ho\x00E0ng"
+            VALUE "FileDescription", "LingBao Control"
+            VALUE "FileVersion", VERSION_TEXT
+            VALUE "InternalName", "LingBaoControl"
+            VALUE "LegalCopyright", L"Copyright 2026 Tr\x1EA7n K\x00EDnh Ho\x00E0ng. Apache License 2.0."
+            VALUE "OriginalFilename", "LingBaoControl.exe"
+            VALUE "ProductName", "LingBao Control"
+            VALUE "ProductVersion", VERSION_TEXT
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

@@ -1,0 +1,41 @@
+# SPDX-FileCopyrightText: 2026 Trần Kính Hoàng <https://github.com/hoaug-tran>
+# SPDX-License-Identifier: Apache-2.0
+
+[package]
+name = "lingbao-app"
+description = "Desktop app for the LingBao LB-M9 PRO Max mouse"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "LingBaoControl"
+path = "src/main.rs"
+
+[dependencies]
+lingbao-i18n.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+lingbao-protocol.workspace = true
+lingbao-device.workspace = true
+lingbao-core.workspace = true
+gpui = "=0.3.0"
+gpui_platform = "=0.3.0"
+gpui-component = "1.2"
+chrono = "0.4"
+image = { version = "0.25", default-features = false }
+raw-window-handle = "0.6"
+windows-sys = { workspace = true, features = [
+    "Win32_Foundation", "Win32_UI_WindowsAndMessaging", "Win32_UI_Input",
+    "Win32_System_Threading", "Win32_System_Registry", "Win32_System_Power",
+    "Win32_UI_Shell", "Win32_Graphics_Gdi", "Win32_Security",
+    "Win32_System_LibraryLoader", "Win32_Devices_DeviceAndDriverInstallation",
+    "Win32_Networking_WinHttp", "Win32_UI_HiDpi", "Win32_UI_Controls", "Win32_UI_Controls_Dialogs", "Win32_Devices_Properties"
+] }
+
+[build-dependencies]
+embed-resource = "3"
